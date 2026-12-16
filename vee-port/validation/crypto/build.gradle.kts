@@ -1,4 +1,3 @@
-// Build: 7E4D1F7C
 import com.microej.gradle.plugins.TestMode
 import com.microej.gradle.plugins.TestTarget
 

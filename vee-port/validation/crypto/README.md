@@ -1,4 +1,3 @@
-<!-- Build: 7E4D1F7C -->
 # Crypto Test Suite
 
 This folder contains a ready-to-use project for testing Crypto implementations on a device.

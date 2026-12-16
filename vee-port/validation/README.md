@@ -1,4 +1,3 @@
-<!-- Build: 7E4D1F7C -->
 # VEE Port Test Suites
 
 The [VEE Port Test Suites](https://docs.microej.com/en/latest/VEEPortingGuide/veePortQualification.html#vee-port-test-suite)

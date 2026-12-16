@@ -1,4 +1,3 @@
-<!-- Build: 7E4D1F7C -->
 # SSL Test Suite
 
 This folder contains a ready-to-use project for testing [Secure Socket Layer](https://docs.microej.com/en/latest/VEEPortingGuide/ssl.html) implementations on a device.

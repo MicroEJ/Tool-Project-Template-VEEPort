@@ -1,4 +1,3 @@
-<!-- Build: 7E4D1F7C -->
 # Audio Test Suite
 
 This folder contains a ready-to-use project for testing [Audio](https://docs.microej.com/en/latest/VEEPortingGuide/audio.html) implementations on a device.

@@ -1,4 +1,3 @@
-<!-- Build: 7E4D1F7C -->
 # Network Core Engine Test Suite
 
 This folder contains a ready-to-use project for testing the [Network Core Engine](https://docs.microej.com/en/latest/VEEPortingGuide/networkCoreEngine.html) implementation on a device.
