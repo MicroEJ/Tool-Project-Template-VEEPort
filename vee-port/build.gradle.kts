@@ -1,4 +1,3 @@
-// Build: 7E4D1F7C
 plugins {
     id("com.microej.gradle.veeport") version libs.versions.microej.sdk
 }

@@ -1,4 +1,3 @@
-<!-- Build: 7E4D1F7C -->
 # ECOM-WIFI Test Suite
 
 This folder contains a ready-to-use project for testing ECOM-WIFI implementations on a device.

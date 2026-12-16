@@ -1,4 +1,3 @@
-<!-- Build: 7E4D1F7C -->
 # WatchdogTimer Test Suite
 
 This folder contains a ready-to-use project for testing [Watchdog Timer](https://docs.microej.com/en/latest/VEEPortingGuide/watchdog-timer.html) implementations on a device.

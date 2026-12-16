@@ -1,4 +1,3 @@
-<!-- Build: 7E4D1F7C -->
 # Serial Test Suite
 
 This folder contains a ready-to-use project for testing [Serial Communication](https://docs.microej.com/en/latest/VEEPortingGuide/serialCommunications.html) implementations on a device.

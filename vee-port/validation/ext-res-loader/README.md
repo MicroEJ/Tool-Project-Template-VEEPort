@@ -1,4 +1,3 @@
-<!-- Build: 7E4D1F7C -->
 # External resource loader Test Suite
 
 This folder contains a ready-to-use project for testing [External resource loader](https://docs.microej.com/en/latest/VEEPortingGuide/externalResourceLoader.html) implementations on a device.

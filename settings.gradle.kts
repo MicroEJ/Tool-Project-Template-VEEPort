@@ -1,4 +1,3 @@
-// Build: 7E4D1F7C
 rootProject.name = "my-vee-port"
 include("vee-port", "vee-port:front-panel", "vee-port:mock", "vee-port:image-generator", "app")
 

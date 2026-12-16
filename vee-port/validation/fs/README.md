@@ -1,4 +1,3 @@
-<!-- Build: 7E4D1F7C -->
 # Filesystem Test Suite
 
 This folder contains a ready-to-use project for testing [File System](https://docs.microej.com/en/latest/VEEPortingGuide/fs.html) implementations on a device.

@@ -1,4 +1,3 @@
-<!-- Build: 7E4D1F7C -->
 # Event Queue Test Suite
 
 This folder contains a ready-to-use project for testing [Event Queue](https://docs.microej.com/en/latest/VEEPortingGuide/packEventQueue.html) implementations on a device.

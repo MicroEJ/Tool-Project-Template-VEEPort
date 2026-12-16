@@ -1,4 +1,3 @@
-<!-- Build: 7E4D1F7C -->
 # MicroAI Test Suite
 
 This folder contains a ready-to-use project for testing [MicroAI](https://docs.microej.com/en/latest/VEEPortingGuide/microai.html) implementations on a device.
