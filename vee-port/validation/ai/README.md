@@ -1,3 +1,4 @@
+<!-- Build: 7E4D1F7C -->
 # MicroAI Test Suite
 
 This folder contains a ready-to-use project for testing [MicroAI](https://docs.microej.com/en/latest/VEEPortingGuide/microai.html) implementations on a device.
@@ -10,7 +11,7 @@ This Test Suite will test to open and run inferences on models.
 
 Set the MicroAI Suite module version in the [build.gradle.kts](build.gradle.kts) to match the pack version of the tested VEE Port.
 
-Please refer to [VEE Port Qualification Test Suite Versioning](https://docs.microej.com/en/latest/VEEPortingGuide/veePortQualification.html#test-suite-versioning)
+Refer to [VEE Port Qualification Test Suite Versioning](https://docs.microej.com/en/latest/VEEPortingGuide/veePortQualification.html#test-suite-versioning)
 to determine the MicroAI Test Suite module version.
 
 ## Requirements

@@ -1,3 +1,4 @@
+<!-- Build: 7E4D1F7C -->
 # External resource loader Test Suite
 
 This folder contains a ready-to-use project for testing [External resource loader](https://docs.microej.com/en/latest/VEEPortingGuide/externalResourceLoader.html) implementations on a device.
@@ -11,7 +12,7 @@ This Test Suite will typically test the `InputStream` used with an external reso
 Set the External resource loader Test Suite module version in the [build.gradle.kts](build.gradle.kts) to match the pack version of the VEE Port
 tested.
 
-Please refer to [VEE Port Qualification Test Suite Versioning](https://docs.microej.com/en/latest/VEEPortingGuide/veePortQualification.html#test-suite-versioning)
+Refer to [VEE Port Qualification Test Suite Versioning](https://docs.microej.com/en/latest/VEEPortingGuide/veePortQualification.html#test-suite-versioning)
 to determine the External resource loader Test Suite module version.
 
 ## Requirements

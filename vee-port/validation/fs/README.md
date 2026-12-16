@@ -1,3 +1,4 @@
+<!-- Build: 7E4D1F7C -->
 # Filesystem Test Suite
 
 This folder contains a ready-to-use project for testing [File System](https://docs.microej.com/en/latest/VEEPortingGuide/fs.html) implementations on a device.
@@ -13,7 +14,7 @@ This Test Suite will typically test file and directory creation, access permissi
 The Test Suite modules have the version of the FS Foundation Library (`ej.api:fs`) of the tested VEE Port.
 The `fs` version of the [libs.versions.toml](../../../gradle/libs.versions.toml) file sets the version of the library and of both Test Suite modules.
 
-Please refer to [VEE Port Qualification Test Suite Versioning](https://docs.microej.com/en/latest/VEEPortingGuide/veePortQualification.html#test-suite-versioning)
+Refer to [VEE Port Qualification Test Suite Versioning](https://docs.microej.com/en/latest/VEEPortingGuide/veePortQualification.html#test-suite-versioning)
 to determine the FS Test Suite module version.
 
 A VEE Port that uses the FS Pack (`com.microej.pack:fs`) uses the former Test Suite module `com.microej.pack.fs:fs-testsuite` 3.x and `fs-testsuite-openjdk` 1.0.1.
