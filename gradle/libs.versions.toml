@@ -1,7 +1,8 @@
+# Build: 7E4D1F7C
 [versions]
 microej-sdk = "1.9.0"
 fs = "2.2.0"
-pack-ui = "14.2.0"
+pack-ui = "14.5.5"
 
 [libraries]
 # APIs
@@ -29,7 +30,7 @@ api-trace =             { group = "ej.api", name = "trace", version = "1.1.1" }
 api-watchdog-timer =    { group = "ej.api", name = "watchdog-timer", version = "2.0.0" }
 
 # Architecture
-architecture = { group = "com.microej.architecture.CM4.CM4hardfp_GCC48", name = "flopi4G25", version = "8.2.0" }
+architecture = { group = "com.microej.architecture.CM4.CM4hardfp_GCC48", name = "flopi4G25", version = "9.0.0" }
 
 # Packs
 pack-ui-architecture =  { group = "com.microej.architecture.CM4.CM4hardfp_GCC48", name = "flopi4G25-ui-pack", version.ref = "pack-ui" }
