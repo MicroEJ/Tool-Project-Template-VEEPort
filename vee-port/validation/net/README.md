@@ -11,13 +11,8 @@ This Test Suite will typically create TCP sockets, UDP sockets, test client side
   - [com.microej.pack.net#net-testsuite](https://repository.microej.com/modules/com/microej/pack/net/net-testsuite/)
   - [com.microej.pack.net#net-testsuite-openjdk](https://repository.microej.com/modules/com/microej/pack/net/net-testsuite-openjdk/)
 
-The Test Suite modules have the version of the NET Foundation Library (`ej.api:net`) of the tested VEE Port.
-The `net` version of the [libs.versions.toml](../../../gradle/libs.versions.toml) file sets the version of the library and of both Test Suite modules.
-
-Please refer to [VEE Port Qualification Test Suite Versioning](https://docs.microej.com/en/latest/VEEPortingGuide/veePortQualification.html#test-suite-versioning)
+Refer to [VEE Port Qualification Test Suite Versioning](https://docs.microej.com/en/latest/VEEPortingGuide/veePortQualification.html#test-suite-versioning)
 to determine the Network Core Engine Test Suite module version.
-
-A VEE Port that uses the NET Pack (`com.microej.pack.net:net-pack`) uses the former Test Suite modules `com.microej.pack.net:net-1_1-testsuite` 4.x and `net-1_1-testsuite-openjdk` 1.x.
 
 ## Requirements
 

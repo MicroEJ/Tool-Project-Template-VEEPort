@@ -11,13 +11,8 @@ This Test Suite will typically test secure sockets using SSL/TLS protocol.
   - [com.microej.pack.net#ssl-testsuite](https://repository.microej.com/modules/com/microej/pack/net/ssl-testsuite/)
   - [com.microej.pack.net#ssl-testsuite-openjdk](https://repository.microej.com/modules/com/microej/pack/net/ssl-testsuite-openjdk/)
 
-The Test Suite modules have the version of the SSL Foundation Library (`ej.api:ssl`) of the tested VEE Port.
-The `ssl` version of the [libs.versions.toml](../../../gradle/libs.versions.toml) file sets the version of the library and of both Test Suite modules.
-
-Please refer to [VEE Port Qualification Test Suite Versioning](https://docs.microej.com/en/latest/VEEPortingGuide/veePortQualification.html#test-suite-versioning)
+Refer to [VEE Port Qualification Test Suite Versioning](https://docs.microej.com/en/latest/VEEPortingGuide/veePortQualification.html#test-suite-versioning)
 to determine the SSL Test Suite module version.
-
-A VEE Port that uses the NET Pack (`com.microej.pack.net:net-pack`) uses the former Test Suite modules `com.microej.pack.net:net-ssl-2_2-testsuite` and `net-ssl-2_2-testsuite-openjdk`.
 
 ## Requirements
 
