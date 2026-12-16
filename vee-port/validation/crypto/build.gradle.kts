@@ -1,3 +1,4 @@
+// Build: 7E4D1F7C
 import com.microej.gradle.plugins.TestMode
 import com.microej.gradle.plugins.TestTarget
 
@@ -36,8 +37,8 @@ testing {
 
                 implementation(libs.api.edc)
                 implementation(libs.api.bon)
-                implementation(libs.testsuite.security)
-                implementation(libs.api.security)
+                implementation(libs.testsuite.crypto)
+                implementation(libs.api.crypto)
             }
 
             targets {
