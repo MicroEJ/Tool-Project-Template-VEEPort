@@ -1,3 +1,4 @@
+<!-- Build: 7E4D1F7C -->
 # VEE Port Test Suites
 
 The [VEE Port Test Suites](https://docs.microej.com/en/latest/VEEPortingGuide/veePortQualification.html#vee-port-test-suite)
@@ -38,7 +39,7 @@ A Test Suite Project requires configurations:
 ### Execution
   
 - Execute the `test` Gradle task on the Test Suite Project either in Command Line or via the IDE).
-- Please refer to [VEE Port Qualification documentation](https://docs.microej.com/en/latest/VEEPortingGuide/veePortQualification.html) 
+- Refer to [VEE Port Qualification documentation](https://docs.microej.com/en/latest/VEEPortingGuide/veePortQualification.html) 
   to know more about Test Suites and how to get reports.
 
 ## Test Suite as part of a VEE Port Multi-Project
@@ -113,7 +114,7 @@ A Test Suite project provides 2 configurations:
   They are declared in the `validation/microej-testsuite-common.properties` file. 
   By default, options are initialized with suitable values to successfully execute the whole Test Suite and should not be changed.
   However in some particular cases, you can adjust Test Suite specific options or memory settings.
-  Please refer to the section named `Test Suite Properties` in the `README` of the specific Test Suite.
+  Refer to the section named `Test Suite Properties` in the `README` of the specific Test Suite.
 
 ## Test Suite Source Code Navigation
 
