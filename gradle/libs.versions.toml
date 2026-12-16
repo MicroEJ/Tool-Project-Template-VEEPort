@@ -2,6 +2,7 @@
 [versions]
 microej-sdk = "1.9.0"
 crypto = "2.3.0"
+event = "3.3.0"
 fs = "2.2.0"
 net = "1.2.0"
 pack-ui = "14.5.5"
@@ -18,7 +19,7 @@ api-drawing =           { group = "ej.api", name = "drawing", version = "1.0.5" 
 api-edc =               { group = "ej.api", name = "edc", version = "1.3.7" }
 api-ecom-network =      { group = "ej.api", name = "ecom-network", version = "2.1.1" }
 api-ecom-wifi =         { group = "ej.api", name = "ecom-wifi", version = "2.2.2" }
-api-event =             { group = "ej.api", name = "event", version = "2.1.0" }
+api-event =             { group = "ej.api", name = "event", version.ref = "event" }
 api-fs =                { group = "ej.api", name = "fs", version.ref = "fs" }
 api-kf =                { group = "ej.api", name = "kf", version = "1.7.0" }
 api-gnss =              { group = "ej.api", name = "gnss", version = "2.0.0" }
@@ -63,7 +64,7 @@ mock-api = { group = "com.microej.tool.runtime", name = "mock-api", version = "2
 testsuite-audio =               { group = "com.microej.pack.audio", name = "audio-testsuite", version = "1.0.0" }
 testsuite-crypto =              { group = "com.microej.pack.crypto", name = "crypto-testsuite", version.ref = "crypto" }
 testsuite-ecom-wifi =           { group = "com.microej.pack.ecom-wifi", name = "ecom-wifi-2_1-testsuite", version = "0.2.0" }
-testsuite-event =               { group = "com.microej.pack.event", name = "event-testsuite", version = "3.1.0" }
+testsuite-event =               { group = "com.microej.pack.event", name = "event-testsuite", version.ref = "event" }
 testsuite-external-resource =   { group = "com.microej.pack.external-resource", name = "external-resource-testsuite", version = "1.0.3" }
 testsuite-fs =                  { group = "com.microej.pack.fs", name = "fs-testsuite-base", version.ref = "fs" }
 testsuite-fs-openjdk =          { group = "com.microej.pack.fs", name = "fs-testsuite-openjdk", version.ref = "fs" }
