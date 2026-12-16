@@ -119,10 +119,10 @@ A Test Suite project provides 2 configurations:
 
 The README, CHANGELOG and source code of each Test Suite is available online:
 
-1. Download the desired Test Suite Module: For example [com.microej.pack.fs#fs-testsuite](https://repository.microej.com/modules/com/microej/pack/fs/fs-testsuite/) (refer to [VEE Port Qualification Test Suite Versioning](https://docs.microej.com/en/latest/VEEPortingGuide/veePortQualification.html#test-suite-versioning) to determine the Test Suite module version).
-2. Unzip the Test Suite `RIP` (it is a zip file): For example `fs-testsuite-[version].rip`.
-3. Open the Java archive `JAR` (it is a zip file): For example `/content/javaLibs/fs-testsuite-[version].jar/`.
-4. Open the desired test: For example `/com/microej/fs/tests/constructors/TestFileInputStream.java`.
+1. Download the desired Test Suite Module: For example [com.microej.pack.fs#fs-testsuite-base](https://repository.microej.com/modules/com/microej/pack/fs/fs-testsuite-base/) (refer to [VEE Port Qualification Test Suite Versioning](https://docs.microej.com/en/latest/VEEPortingGuide/veePortQualification.html#test-suite-versioning) to determine the Test Suite module version).
+2. Open the Java archive of the sources (it is a zip file): For example `fs-testsuite-base-[version]-sources.jar`.
+   If the module has no sources archive, unzip the Test Suite `RIP` (it is a zip file), then open the Java archive `JAR` (it is a zip file) in its `/content/javaLibs/` folder.
+3. Open the desired test: For example `/com/microej/fs/tests/constructors/TestFileInputStream.java`.
 
 ## Troubleshooting
 

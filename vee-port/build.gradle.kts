@@ -10,12 +10,13 @@ microej {
 dependencies {
     microejArchitecture(libs.architecture)
 
-    // Only 3 packs are installed by default: UI, FS and NET.
-    // Comment/uncomment the packs depending on your needs.
+    // Only UI, FS and NET are installed by default.
+    // Comment/uncomment the packs and the Foundation Libraries depending on your needs.
     // If the UI pack is removed, do not forget to remove the related
     // dependencies and configuration in the Front Panel project.
+    // The FS Foundation Library is configured in the FS section of the configuration.properties file.
     microejPack(libs.pack.ui.architecture)
-    microejPack(libs.pack.fs)
+    microejPack(libs.api.fs)
     microejPack(libs.pack.net)
     // api(libs.api.microai)
     // microejPack(libs.pack.audio)

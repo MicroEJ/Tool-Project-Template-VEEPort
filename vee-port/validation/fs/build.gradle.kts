@@ -45,16 +45,18 @@ testing {
                 all {
                     testTask.configure {
                         filter {
-                            includeTestsMatching("Test*")
-                            excludeTestsMatching("*AllTestClasses")
-                            excludeTestsMatching("*SingleTest*")
+                            // The tests are JUnit classes. In the MAIN mode, run the class that the JUnit processor
+                            // generates for each test class: _AllTests_<test class>.
+                            includeTestsMatching("*._AllTests_*")
                             // do not embed inner classes as test classes
                             excludeTestsMatching("*$*")
 
-                            // Including this test throws a "ClassNotFoundException: ej.lang.ResourceManager"
-                            // because resourcemanager-1.0-api not in the classpath used by JUnit to discover tests classes
-                            // because it hab to be removed from the test runtime classpath (see dependencies above). 
-                            excludeTestsMatching("TestResources01")
+                            // The tests of a file system class that the VEE Port does not use fail.
+                            // The VEE Port configuration selects com.microej.fs.Unix by default:
+                            // exclude the tests of a Windows file system.
+                            excludeTestsMatching("*Windows*")
+                            // Exclude a test class with its generated class name, for example:
+                            // excludeTestsMatching("*._AllTests_TestGeneratedLargeFileAvailable")
                         }
                     }
                 }
