@@ -9,10 +9,7 @@ This Test Suite will typically send data on one serial port and receive it on an
 - Tested Foundation Library: [Serial](https://repository.microej.com/modules/ej/api/serial/)
 - Test Suite Module: [com.microej.pack.serial#serial-testsuite](https://repository.microej.com/modules/com/microej/pack/serial/serial-testsuite/)
 
-The Test Suite module has the version of the Serial Foundation Library (`ej.api:serial`) of the tested VEE Port.
-The `serial` version of the [libs.versions.toml](../../../gradle/libs.versions.toml) file sets the version of the library and of the Test Suite module.
-
-Please refer to [VEE Port Qualification Test Suite Versioning](https://docs.microej.com/en/latest/VEEPortingGuide/veePortQualification.html#test-suite-versioning)
+Refer to [VEE Port Qualification Test Suite Versioning](https://docs.microej.com/en/latest/VEEPortingGuide/veePortQualification.html#test-suite-versioning)
 to determine the Serial Test Suite module version.
 
 ## Requirements
