@@ -6,6 +6,7 @@ event = "3.3.0"
 fs = "2.2.0"
 net = "1.2.0"
 pack-ui = "14.5.5"
+serial = "3.1.0"
 ssl = "2.4.0"
 
 [libraries]
@@ -27,6 +28,7 @@ api-microai =           { group = "ej.api", name = "microai", version = "2.3.0" 
 api-microui =           { group = "ej.api", name = "microui", version = "3.6.0" }
 api-microvg =           { group = "ej.api", name = "microvg", version = "1.5.0" }
 api-net =               { group = "ej.api", name = "net", version.ref = "net" }
+api-serial =            { group = "ej.api", name = "serial", version.ref = "serial" }
 api-sni =               { group = "ej.api", name = "sni", version = "1.4.4" }
 api-sp =                { group = "ej.api", name = "sp", version = "2.0.4" }
 api-ssl =               { group = "ej.api", name = "ssl", version.ref = "ssl" }
@@ -74,6 +76,7 @@ testsuite-microai =             { group = "com.microej.pack.microai", name = "mi
 testsuite-net =                 { group = "com.microej.pack.net", name = "net-testsuite", version.ref = "net" }
 testsuite-net-wifi =            { group = "com.microej.pack.net", name = "net-1_1-testsuite-wifi", version = "2.1.1" }
 testsuite-net-openjdk =         { group = "com.microej.pack.net", name = "net-testsuite-openjdk", version.ref = "net" }
+testsuite-serial =              { group = "com.microej.pack.serial", name = "serial-testsuite", version.ref = "serial" }
 testsuite-ssl =                 { group = "com.microej.pack.net", name = "ssl-testsuite", version.ref = "ssl" }
 testsuite-ssl-openjdk =         { group = "com.microej.pack.net", name = "ssl-testsuite-openjdk", version.ref = "ssl" }
 testsuite-ui =                  { group = "com.microej.pack.ui", name = "ui-testsuite", version.ref = "pack-ui" }
