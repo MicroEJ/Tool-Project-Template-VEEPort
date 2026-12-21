@@ -15,23 +15,23 @@ dependencies {
     // If the UI pack is removed, do not forget to remove the related
     // dependencies and configuration in the Front Panel project.
     // The FS Foundation Library is configured in the FS section of the configuration.properties file.
-    api(libs.pack.ui.architecture)
+    microejPack(libs.pack.ui.architecture)
     api(libs.api.fs)
     // SSL needs NET and Crypto.
     api(libs.api.net)
     api(libs.api.ssl)
     api(libs.api.crypto)
     // api(libs.api.microai)
-    // api(libs.pack.audio)
-    // api(libs.pack.bluetooth)
-    // api(libs.pack.device)
-    // api(libs.pack.ecom.network)
-    // api(libs.pack.ecom.wifi)
+    // microejPack(libs.pack.audio)
+    // microejPack(libs.pack.bluetooth)
+    // microejPack(libs.pack.device)
+    // microejPack(libs.pack.ecom.network)
+    // microejPack(libs.pack.ecom.wifi)
     // api(libs.api.event)
-    // api(libs.pack.gnss)
+    // microejPack(libs.pack.gnss)
     // api(libs.api.serial)
-    // api(libs.pack.vg)
-    // api(libs.pack.watchdog.timer)
+    // microejPack(libs.pack.vg)
+    // microejPack(libs.pack.watchdog.timer)
 
     microejFrontPanel(project(":vee-port:front-panel"))
 
