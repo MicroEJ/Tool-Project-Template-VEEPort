@@ -11,7 +11,7 @@ project(":vee-port:image-generator").projectDir = file("vee-port/extensions/imag
 //include("vee-port:validation:audio")
 include("vee-port:validation:core")
 include("vee-port:validation:crypto")
-include("vee-port:validation:ecom-wifi")
+//include("vee-port:validation:ecom-wifi")
 //include("vee-port:validation:event-queue")
 //include("vee-port:validation:ext-res-loader")
 include("vee-port:validation:fs")

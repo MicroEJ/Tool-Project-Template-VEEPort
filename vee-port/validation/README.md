@@ -73,7 +73,7 @@ Then for each added Tests Suite project:
 
     ```
     dependencies {
-      microejVee(project(":vee-port"))
+      testMicroejVee(project(":vee-port"))
     }
     ```
 
@@ -166,8 +166,8 @@ serial.serialutil.SerialException: could not open port 'COM7': FileNotFoundError
   Execution failed for task ':loadVee'.
   > No VEE defined.
     Possible options to load a VEE are:
-    - (1) Declare a Module dependency with the `microejVee` configuration (e.g. `microejVee("com.mycompany:myvee:M.m.p")').
-    - (2) Define a local VEE directory as File dependency with the `microejVee` configuration (e.g. `microejVee(files("path/to/vee/source"))').  - (3) Define a local VEE archive as File dependency with the `microejVee` configuration (e.g. `microejVee(files("path/to/vee/file.zip"))').
+    - (1) Declare a Module dependency with the `testMicroejVee` configuration (e.g. `testMicroejVee("com.mycompany:myvee:M.m.p")').
+    - (2) Define a local VEE directory as File dependency with the `testMicroejVee` configuration (e.g. `testMicroejVee(files("path/to/vee/source"))').  - (3) Define a local VEE archive as File dependency with the `testMicroejVee` configuration (e.g. `testMicroejVee(files("path/to/vee/file.zip"))').
 ```
 
 Ensure the VEE Port is defined in the ``dependencies`` block of the ``build.gradle.kts`` file 
