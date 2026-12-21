@@ -17,11 +17,6 @@ dependencies {
     // Use a published version of a VEE Port
     // or a local VEE Port project with includeBuild directive
     // testMicroejVee("com.mycompany:vee-port:1.0.0")
-
-    // Use a built VEE Port (can be used for SDK5 compatibility)
-    // In this case, architectureUsage is determined by the VEE Port
-    // Use double "\" on Windows
-    // testMicroejVee(files("/path/to/vee-port/build/veePort/source"))
 }
 
 testing {
