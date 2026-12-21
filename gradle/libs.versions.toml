@@ -1,5 +1,5 @@
 [versions]
-microej-sdk = "1.9.0"
+microej-sdk = "2.0.0"
 crypto = "2.3.0"
 event = "3.3.0"
 fs = "2.2.0"

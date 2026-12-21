@@ -16,20 +16,20 @@ dependencies {
     // dependencies and configuration in the Front Panel project.
     // The FS Foundation Library is configured in the FS section of the configuration.properties file.
     microejPack(libs.pack.ui.architecture)
-    microejPack(libs.api.fs)
+    api(libs.api.fs)
     // SSL needs NET and Crypto.
-    microejPack(libs.api.net)
-    microejPack(libs.api.ssl)
-    microejPack(libs.api.crypto)
+    api(libs.api.net)
+    api(libs.api.ssl)
+    api(libs.api.crypto)
     // api(libs.api.microai)
     // microejPack(libs.pack.audio)
     // microejPack(libs.pack.bluetooth)
     // microejPack(libs.pack.device)
     // microejPack(libs.pack.ecom.network)
     // microejPack(libs.pack.ecom.wifi)
-    // microejPack(libs.api.event)
+    // api(libs.api.event)
     // microejPack(libs.pack.gnss)
-    // microejPack(libs.api.serial)
+    // api(libs.api.serial)
     // microejPack(libs.pack.vg)
     // microejPack(libs.pack.watchdog.timer)
 
